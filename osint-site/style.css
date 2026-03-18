@@ -1,0 +1,174 @@
+/* Reset de estilos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #00bfae;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Botão de alternar tema */
+#theme-toggle {
+    background-color: #004d40;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #00332e;
+}
+
+/* Seções de conteúdo */
+section {
+    padding: 40px 0;
+}
+
+/* Títulos */
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #00796b;
+}
+
+/* Cards de funcionalidades */
+.funcionalidades-list {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.funcionalidade {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.funcionalidade:hover {
+    transform: scale(1.05);
+}
+
+.funcionalidade h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.funcionalidade p {
+    font-size: 1em;
+    color: #555;
+}
+
+/* Botão do Discord */
+#discord {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.discord-btn {
+    background-color: #7289da;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.discord-btn:hover {
+    background-color: #5a6ea0;
+}
+
+/* Rodapé */
+footer {
+    background-color: #00796b;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Modo escuro */
+body.dark-mode {
+    background-color: #121212;
+    color: #fff;
+}
+
+body.dark-mode header {
+    background-color: #004d40;
+}
+
+body.dark-mode footer {
+    background-color: #004d40;
+}
+
+body.dark-mode .funcionalidade {
+    background-color: #333;
+    color: #fff;
+}
+
+body.dark-mode .funcionalidade h3 {
+    color: #00bfae;
+}
+
+body.dark-mode .funcionalidade p {
+    color: #ddd;
+}
+
+body.dark-mode .discord-btn {
+    background-color: #7289da;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .funcionalidades-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .funcionalidade {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
